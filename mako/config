@@ -12,7 +12,7 @@ padding=10
 border-size=2
 border-radius=0
 default-timeout=5000
-ignore-timeout=0
+ignore-timeout=1
 max-visible=5
 sort=-time
 anchor=top-right
@@ -23,4 +23,4 @@ default-timeout=3000
 
 [urgency=high]
 border-color=#cc3333ff
-default-timeout=0
+default-timeout=7000
