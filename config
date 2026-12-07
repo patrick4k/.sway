@@ -275,3 +275,4 @@ exec_always exec ~/.config/sway/scripts/bar
 exec $ws-cycle $ws11
 
 include /etc/sway/config.d/*
+include ~/.config/sway/local.d/*.conf
