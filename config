@@ -243,6 +243,9 @@ mode "super" {
     bindsym Shift+$right $resize grow width 128px
     bindsym Shift+$down $resize shrink height 128px
     bindsym Shift+$up $resize grow height 128px
+
+    # pin flowing windows
+    bindsym $mod+P sticky toggle
 }
 
 ### Utilities:
