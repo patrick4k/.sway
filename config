@@ -7,6 +7,7 @@ set $up k
 set $right l
 set $term ghostty
 set $editor emacsclient -c
+set $browser waterfox
 set $lock_timeout 5400 # 1.5hr
 set $screen_off_timeout 5400 # 1.5hr
 
@@ -50,6 +51,7 @@ seat seat0 hide_cursor when-typing disabled
     bindsym $mod+T exec $term
     bindsym $mod+Return exec $term
     bindsym $mod+Shift+Return exec $editor
+    bindsym $mod+Ctrl+Return exec $browser
 
     # Kill focused window
     bindsym $mod+q kill
