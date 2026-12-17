@@ -3,12 +3,10 @@ set -euo pipefail
 
 # *** Configuration ***
 
-# Layout: tabbed, splith, splitv
 LAYOUT=tabbed
 
-# Size: percentage of the workspace, or pixels (px instead of ppt).
-WIDTH="80 ppt"
-HEIGHT="75 ppt"
+WIDTH="1080 px"
+HEIGHT="1080 px"
 
 # Keep manual size/position changes after creating the group. If
 # false, every time you add something to this workspace, the geometry
