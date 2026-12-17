@@ -43,7 +43,7 @@ input type:touchpad {
 
 mouse_warping container
 seat seat0 hide_cursor 3000
-seat seat0 hide_cursor when-typing enabled
+seat seat0 hide_cursor when-typing disabled
 
 ### Key bindings
     # Start a terminal
